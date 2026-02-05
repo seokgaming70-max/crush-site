@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crush Mo Ba Ko? 💕</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ff69b4, #ffb6c1);
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        p {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+        .buttons {
+            margin: 30px 0;
+        }
+        button {
+            background: #ff1493;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 0 10px;
+        }
+        button:hover {
+            background: #dc143c;
+        }
+        #response {
+            display: none;
+            font-size: 1.3em;
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Crush Mo Ba Ko? 😏💖</h1>
+    <p>pogi ko talaga by:larry</p>
+    <img src="https://via.placeholder.com/400x300/ff69b4/ffffff?text=Crush+Alert" alt="Crush image placeholder">
+    
+    <div class="buttons">
+        <button onclick="showResponse('yes')">Yes! 😍</button>
+        <button onclick="showResponse('no')">No... 😅</button>
+    </div>
+    
+    <div id="response"></div>
+
+    <script>
+        function showResponse(answer) {
+            const responseDiv = document.getElementById('response');
+            if (answer === 'yes') {
+                responseDiv.innerHTML = `
+                     <p>"yusk kadiri hahaha"</p>
+                    <img src="https://via.placeholder.com/300x200/ff1493/ffffff?text=Happy+Ending" alt="Happy ending">
+                `;
+            } else {
+                responseDiv.innerHTML = `
+                    <p>"okay lang marami namang iba"</p>
+                    <img src="https://via.placeholder.com/300x200/dc143c/ffffff?text=Funny+Rejection" alt="Funny rejection">
+                `;
+            }
+            responseDiv.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
